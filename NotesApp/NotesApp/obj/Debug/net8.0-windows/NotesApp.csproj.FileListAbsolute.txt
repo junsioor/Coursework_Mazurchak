@@ -1,0 +1,17 @@
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.MainForm.resources
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.Properties.Resources.resources
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.csproj.GenerateResource.cache
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.AssemblyInfoInputs.cache
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.AssemblyInfo.cs
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.csproj.CoreCompileInputs.cache
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\bin\Debug\net8.0-windows\NotesApp.exe
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\bin\Debug\net8.0-windows\NotesApp.deps.json
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\bin\Debug\net8.0-windows\NotesApp.runtimeconfig.json
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\bin\Debug\net8.0-windows\NotesApp.dll
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\bin\Debug\net8.0-windows\NotesApp.pdb
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.dll
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\refint\NotesApp.dll
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.pdb
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\NotesApp.genruntimeconfig.cache
+E:\CP_MAZURCHAK_C#\NotesApp\NotesApp\obj\Debug\net8.0-windows\ref\NotesApp.dll
